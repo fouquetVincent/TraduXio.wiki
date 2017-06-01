@@ -1,7 +1,7 @@
 # Sommaire
 
 * [Introduction](#Introduction)
-* [Gestion des droits (rappel)](#Gestion des droits d'une œuvre (rappel))
+* [Gestion des droits dérivés d'une œuvre](#Gestion-droits)
 * [Liste des fonctionnalités restantes](#Liste)
 * [Comment les développer](#Code)
 
