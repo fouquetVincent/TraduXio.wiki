@@ -14,7 +14,7 @@ Cette partie va permettre de lister les fonctionnalités concernant la gestion d
 
 ***
 
-# Gestion des droits d'une œuvre (rappel)
+# Gestion des droits
 
 Pour rappel, les différents entretient que notre équipe a eut avec l'une des parties prenantes de ce projet, le Professeur Guillaume Jeanmaire, ont mis en lumière la nécessité de concevoir un système de gestion des droits dérivées d'une œuvre. 
 En effet, dans un soucis de respect des législations concernant les droits d'auteurs et pour que ses étudiants puissent se partager leurs travaux, Guillaume Jeanmaire a souhaité la mise en place d'un système qui permettrait, suivant le type de licence de l’œuvre original, si les traducteurs peuvent partager leurs traductions et si oui avec quels autres personnes.
