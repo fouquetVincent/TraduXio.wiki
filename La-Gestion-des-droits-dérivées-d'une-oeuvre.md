@@ -2,7 +2,7 @@
 
 * [Introduction](#introduction)
 * [Gestion des droits](#gestion-des-droits)
-* [Liste des fonctionnalités restantes](#liste-des-fonctionnalités)
+* [Liste des fonctionnalités restantes](#liste-des-fonctionnalités-restantes)
 * [Comment les développer](#comment-les-développer)
 
 ***
@@ -22,5 +22,13 @@ En effet, dans un soucis de respect des législations concernant les droits d'au
 Nous avons donc mis en place un système de Gestion des droits dérivés d'une œuvre qui détecte le type de licence de l’œuvre original et le type de partage souhaiter par la personne ayant publie l’œuvre originale. Nos fonctions décident alors si d'autres utilisateurs peuvent faire une traduction de cette œuvre, la partager, rendre publique ou privée leur traduction...
 
 Pour plus d'informations, rendez vous sur la page Wiki [Travail fait en P17](http://github.com) rubrique [Gestion des droits](http://github.com).
+
+***
+
+#Liste des fonctionnalités restantes
+
+***
+
+#Comment les développer
 
 ***
