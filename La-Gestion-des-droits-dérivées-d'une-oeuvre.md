@@ -25,10 +25,10 @@ Pour plus d'informations, rendez vous sur la page Wiki [Travail fait en P17](htt
 
 ***
 
-#Liste des fonctionnalités restantes
+# Liste des fonctionnalités restantes
 
 ***
 
-#Comment les développer
+# Comment les développer
 
 ***
