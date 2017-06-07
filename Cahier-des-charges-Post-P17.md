@@ -31,11 +31,15 @@ Pour rendre une version originale libre de droits publique, il suffit de cliquer
 #### Version originale publique
 ![Rendre public une version originale](https://utt.mybalsamiq.com/mockups/5838200.png?key=9c8b61c0271d500f33e320a440c4f428cb530910)
 Une version originale publique ne peut pas voir ses droits d'accès modifiés. Pour cela, la liste déroulante disparait pour laisser place à l'icone Public en bas à droite.
+
 ### Tests
 ### Implémentation
 
-## La Gestion des droits dérivées d'une œuvre
+***
 
+## La gestion des droits dérivées d'une œuvre
+
+***
 
 ## Autres fonctionnalités prioritaires
 
