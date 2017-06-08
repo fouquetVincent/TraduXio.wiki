@@ -1,7 +1,8 @@
 # Sommaire du Tutoriel
 
 * [Introduction](#introduction)
-* 
+* [Travail avec un éditeur sur une œuvre protégée](#travail-avec-un-éditeur-sur-une-œuvre-protégée)
+*
 
 ***
 
