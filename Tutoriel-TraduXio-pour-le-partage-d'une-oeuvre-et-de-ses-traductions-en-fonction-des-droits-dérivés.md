@@ -3,6 +3,7 @@
 * [Introduction](#introduction)
 * [Travail avec un éditeur sur une œuvre protégée](#travail-avec-un-éditeur-sur-une-œuvre-protégée)
 * [Travail de traduction de la part des élèves en binôme](#travail-de-traduction-de-la-part-des-élèves-en-binôme)
+* []()
 
 ***
 
@@ -34,7 +35,7 @@ Si un binôme veut néanmoins rendre public leurs traductions pour un élève en
 
 Attention, ce partage n'est possible que si cet élève (celui qui attend le partage) à reçu le partage de l'oeuvre original par le professeur. Les droits dérivées empêchent une personne d’accéder à une traduction et par conséquent à l'oeuvre original si il n'a pas reçu précédemment les droits de lecture sur l'oeuvre.
 
-A la fin du travail, pour la présentation à la classe par exemple, les élèves clique sur le champs Public est ainsi, tout les étudiants ayant reçu le partage de l'oeuvre original pourront accèder à la traduction de l'élève.
+A la fin du travail, pour la présentation à la classe par exemple, les élèves clique sur le champs Public est ainsi, tout les étudiants ayant reçu le partage de l'oeuvre original pourront accéder à la traduction de l'élève.
 
 ***
 
