@@ -19,9 +19,27 @@ Quand il aura fini sa traduction, il n'aura qu'à la partagée avec l'éditeur s
 
 ***
 
-# Travail de traduction d'élèves en binôme
+# Travail de traduction de la part des élèves (travail fait en binôme)
 
 Un professeur veut que ses élèves fassent la traduction d'une œuvre (ou d'un passage d'une œuvre).
+Les élèves travaillent en binôme, le temps du la rédaction de la traduction ils n'ont pas accès aux travaux des autres élèves. A la fin du travail, ils doivent rendent public leurs traductions aux autres.
+
+Tout d'abord le professeur ajoute sur la plateforme l'oeuvre original, qui par défaut est privée (car l'oeuvre est régulièrement soumise à des droits d'auteurs). 
+
+Le professeur clique sur le menu déroulant (où le champs privée est sélectionner par défaut), est clique sur le champs "partagée". La il renseigne les adresses mails ou pseudo de ses étudiants pour qu'ils puissent accéder à l'oeuvre qu'ils devront traduire.
+
+Les élèves font leurs traductions qui sera privée, car ils ne doivent pas la rendre visible pour les autres étudiants.
+Si un binôme veut néanmoins rendre public leurs traductions pour un élève en particulier, ils peuvent la partagé avec lui en cliquant sur le champ Partagée du menu déroulant.
+
+Attention, ce partage n'est possible que si cet élève (celui qui attend le partage) à reçu le partage de l'oeuvre original par le professeur. Les droits dérivées empêchent une personne d’accéder à une traduction et par conséquent à l'oeuvre original si il n'a pas reçu précédemment les droits de lecture sur l'oeuvre.
+
+A la fin du travail, pour la présentation à la classe par exemple, les élèves clique sur le champs Public est ainsi, tout les étudiants ayant reçu le partage de l'oeuvre original pourront accèder à la traduction de l'élève.
+
+***
+
+# Travail individuel sur une traduction
+
+
 
 
 
