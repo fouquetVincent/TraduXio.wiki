@@ -2,7 +2,7 @@
 
 * [Introduction](#introduction)
 * [Travail avec un éditeur sur une œuvre protégée](#travail-avec-un-éditeur-sur-une-œuvre-protégée)
-*
+* [Travail de traduction de la part des élèves en binôme](#travail-de-traduction-de-la-part-des-élèves-en-binôme)
 
 ***
 
@@ -20,7 +20,7 @@ Quand il aura fini sa traduction, il n'aura qu'à la partagée avec l'éditeur s
 
 ***
 
-# Travail de traduction de la part des élèves (travail fait en binôme)
+# Travail de traduction de la part des élèves en binôme
 
 Un professeur veut que ses élèves fassent la traduction d'une œuvre (ou d'un passage d'une œuvre).
 Les élèves travaillent en binôme, le temps du la rédaction de la traduction ils n'ont pas accès aux travaux des autres élèves. A la fin du travail, ils doivent rendent public leurs traductions aux autres.
