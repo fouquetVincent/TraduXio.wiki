@@ -33,9 +33,7 @@ Le professeur clique sur le menu déroulant (où le champs "Privé" est sélecti
 Un seul élève par binôme créé une traduction de l’œuvre. Cette traduction est, par défaut, privée et visible uniquement par celui qui l'a créée. Cet élève va donc partager cette traduction avec le professeur ainsi que son camarade pour qu'ils puissent travailler en collaboration (Attention, ce partage n'est possible que si l'élève qui attend le partage de la traduction a précédemment reçu le partage de l’œuvre originale par le professeur. Les droits dérivés empêchent une personne d’accéder à une traduction et par conséquent à l’œuvre originale si il n'a pas reçu précédemment les droits de lecture sur l’œuvre originale). Pour cela, il clique sur la liste déroulante et sélectionne l'option "Partagé". Une fenêtre s'ouvre. L'élève y renseigne l'adresse mail de son camarade ainsi que celui du professeur et clique "Valider". Ainsi chaque binôme a accès à sa propre traduction. Le professeur a, quant à lui, accès aux traductions de chacun des binômes.
 Si un binôme souhaite présenter sa traduction à tous les autres binômes (pour une présentation finale par exemple), un des élèves du binôme rend public la traduction. Pour faire ceci, un des deux élèves clique sur la liste déroulante et sélectionne l'option "Public". Ainsi la traduction va être accessible à tous ceux qui ont accès à l’œuvre originale, à savoir tous les élèves.
 
-***
-
-# Travail individuel sur une traduction
+# Travail de traduction de la part des élèves seuls
 
 Un professeur veut que ses élèves fassent la traduction d'une œuvre (ou d'un passage d'une œuvre).
 Les élèves travaillent seuls, le temps de la traduction ils n'ont pas accès aux travaux des autres élèves. A la fin du travail, ils peuvent rendre public leurs traductions afin de les partager avec les autres élèves.
