@@ -3,7 +3,7 @@
 * [Introduction](#introduction)
 * [Travail avec un éditeur sur une œuvre protégée](#travail-avec-un-éditeur-sur-une-œuvre-protégée)
 * [Travail de traduction de la part des élèves en binôme](#travail-de-traduction-de-la-part-des-élèves-en-binôme)
-* []()
+* [Travail de traduction de la part des élèves seuls]()
 
 ***
 
