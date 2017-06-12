@@ -21,7 +21,7 @@ Quand il aura fini sa traduction, il n'aura qu'à la partagée avec l'éditeur s
 
 ***
 
-# Travail de traduction de la part des élèves en binôme
+# TEST
 
 Un professeur veut que ses élèves fassent la traduction d'une œuvre (ou d'un passage d'une œuvre).
 Les élèves travaillent en binôme, le temps de la traduction ils n'ont pas accès aux travaux des autres élèves. A la fin du travail, ils peuvent rendre public leurs traductions afin de les partager avec les autres élèves.
