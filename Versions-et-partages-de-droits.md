@@ -20,6 +20,8 @@ Attention : Seul l'utilisateur ayant crée la version originale peut la modifier
 
 La création d'une version originale est par défaut privé, quelque soit sa licence (A CHANGER DANS LES FEATURES). Seul l'utilisateur ayant crée la version peut lire, éditer, traduire et partager sa publication.
 
+
+
 Selon la même logique, la création d'une version traduction est par défaut privé, quelque soit sa licence. Seul l'utilisateur ayant crée la version peut lire, éditer, traduire et partager sa publication.
 
 ### Partage privé
@@ -38,8 +40,10 @@ La publication d'une version traduction :
 
 ATTENTION : La publication d'une version est irréversible. Une fois mise en ligne, seul une publication illégale ou signalée par les utilisateurs peut être enlevé de la plateforme. 
 
-## License
+***
 
-Lors de la création d'une version originale, l'utilisateur peut choisir deux types de licences: 
-* Libre de droit : La création d'une version originale est par défaut privé (A CHANGER DANS LES FEATURES). Seul l'utilisateur ayant crée la version peut lire, éditer, traduire et partager sa publication.
-* Droits réservés : La création d'une version originale ayant des droits réservés est par défaut privé (A CHANGER DANS LES FEATURES). Seul l'utilisateur ayant crée la version peut lire, éditer, traduire et partager sa publication.
+***
+
+***
+
+***
